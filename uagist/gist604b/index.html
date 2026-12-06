@@ -1,208 +1,770 @@
+
 <!DOCTYPE HTML>
 <!--
-	Prologue by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+  Prologue by HTML5 UP
+  html5up.net | @ajlkn
+  Free for personal and commercial use under the
+  CCA 3.0 license (html5up.net/license)
+
+  Customized for Parker J. LeClair
+  GIST 604B – Open Source GIS | Fall 2026
 -->
-<html>
-	<head>
-		<title>Prologue by HTML5 UP</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="assets/css/main.css" />
-	</head>
-	<body class="is-preload">
+<html lang="en">
 
-		<!-- Header -->
-			<div id="header">
+<head>
+  <meta charset="utf-8" />
 
-				<div class="top">
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  />
 
-					<!-- Logo -->
-						<div id="logo">
-							<span class="image avatar48"><img src="images/avatar.jpg" alt="" /></span>
-							<h1 id="title">Jane Doe</h1>
-							<p>Hyperspace Engineer</p>
-						</div>
+  <title>
+    GIST 604B – Open Source GIS | Parker J. LeClair
+  </title>
 
-					<!-- Nav -->
-						<nav id="nav">
-							<ul>
-								<li><a href="#top" id="top-link"><span class="icon solid fa-home">Intro</span></a></li>
-								<li><a href="#portfolio" id="portfolio-link"><span class="icon solid fa-th">Portfolio</span></a></li>
-								<li><a href="#about" id="about-link"><span class="icon solid fa-user">About Me</span></a></li>
-								<li><a href="#contact" id="contact-link"><span class="icon solid fa-envelope">Contact</span></a></li>
-							</ul>
-						</nav>
+  <meta
+    name="description"
+    content="University of Arizona GIST 604B portfolio showcasing QGIS, Python, GeoPandas, PostGIS, OpenStreetMap, and Leaflet projects."
+  />
 
-				</div>
+  <link
+    rel="icon"
+    type="image/png"
+    href="/assets/PJL_Favicon2.png"
+  />
 
-				<div class="bottom">
+  <!-- Original HTML5 UP Prologue stylesheet -->
+  <link
+    rel="stylesheet"
+    href="assets/css/main.css"
+  />
 
-					<!-- Social Icons -->
-						<ul class="icons">
-							<li><a href="#" class="icon brands fa-twitter"><span class="label">Twitter</span></a></li>
-							<li><a href="#" class="icon brands fa-facebook-f"><span class="label">Facebook</span></a></li>
-							<li><a href="#" class="icon brands fa-github"><span class="label">Github</span></a></li>
-							<li><a href="#" class="icon brands fa-dribbble"><span class="label">Dribbble</span></a></li>
-							<li><a href="#" class="icon solid fa-envelope"><span class="label">Email</span></a></li>
-						</ul>
+  <!-- Custom styling matching parkerjleclair.com -->
+  <link
+    rel="stylesheet"
+    href="assets/css/custom.css"
+  />
 
-				</div>
+</head>
 
-			</div>
+<body class="is-preload">
 
-		<!-- Main -->
-			<div id="main">
+  <!-- ======================================================
+       SIDEBAR
+       HTML5 UP Prologue responsive layout
+       Navigation styled to match original website
+       ====================================================== -->
 
-				<!-- Intro -->
-					<section id="top" class="one dark cover">
-						<div class="container">
+  <div id="header">
 
-							<header>
-								<h2 class="alt">Hi! I'm <strong>Prologue</strong>, a <a href="http://html5up.net/license">free</a> responsive<br />
-								site template designed by <a href="http://html5up.net">HTML5 UP</a>.</h2>
-								<p>Ligula scelerisque justo sem accumsan diam quis<br />
-								vitae natoque dictum sollicitudin elementum.</p>
-							</header>
+    <div class="top">
 
-							<footer>
-								<a href="#portfolio" class="button scrolly">Magna Aliquam</a>
-							</footer>
+      <!-- Profile -->
+      <div id="logo">
 
-						</div>
-					</section>
+        <span class="image">
+          <img
+            src="/assets/PJL.jpg"
+            alt="Parker J. LeClair"
+            class="course-profile"
+          />
+        </span>
 
-				<!-- Portfolio -->
-					<section id="portfolio" class="two">
-						<div class="container">
+        <h1 id="title">
+          Parker J. LeClair
+        </h1>
 
-							<header>
-								<h2>Portfolio</h2>
-							</header>
+        <p>
+          Geology • Geospatial Technology •
+          Environmental Science
+        </p>
 
-							<p>Vitae natoque dictum etiam semper magnis enim feugiat convallis convallis
-							egestas rhoncus ridiculus in quis risus amet curabitur tempor orci penatibus.
-							Tellus erat mauris ipsum fermentum etiam vivamus eget. Nunc nibh morbi quis
-							fusce hendrerit lacus ridiculus.</p>
+      </div>
 
-							<div class="row">
-								<div class="col-4 col-12-mobile">
-									<article class="item">
-										<a href="#" class="image fit"><img src="images/pic02.jpg" alt="" /></a>
-										<header>
-											<h3>Ipsum Feugiat</h3>
-										</header>
-									</article>
-									<article class="item">
-										<a href="#" class="image fit"><img src="images/pic03.jpg" alt="" /></a>
-										<header>
-											<h3>Rhoncus Semper</h3>
-										</header>
-									</article>
-								</div>
-								<div class="col-4 col-12-mobile">
-									<article class="item">
-										<a href="#" class="image fit"><img src="images/pic04.jpg" alt="" /></a>
-										<header>
-											<h3>Magna Nullam</h3>
-										</header>
-									</article>
-									<article class="item">
-										<a href="#" class="image fit"><img src="images/pic05.jpg" alt="" /></a>
-										<header>
-											<h3>Natoque Vitae</h3>
-										</header>
-									</article>
-								</div>
-								<div class="col-4 col-12-mobile">
-									<article class="item">
-										<a href="#" class="image fit"><img src="images/pic06.jpg" alt="" /></a>
-										<header>
-											<h3>Dolor Penatibus</h3>
-										</header>
-									</article>
-									<article class="item">
-										<a href="#" class="image fit"><img src="images/pic07.jpg" alt="" /></a>
-										<header>
-											<h3>Orci Convallis</h3>
-										</header>
-									</article>
-								</div>
-							</div>
+      <!-- Main website navigation -->
+      <!-- Uses a separate ID to avoid Prologue's
+           original single-page scroll tracking. -->
 
-						</div>
-					</section>
+      <nav
+        id="site-navigation"
+        aria-label="Main website navigation"
+      >
 
-				<!-- About Me -->
-					<section id="about" class="three">
-						<div class="container">
+        <ul>
 
-							<header>
-								<h2>About Me</h2>
-							</header>
+          <li>
+            <a href="/">
+              Home
+            </a>
+          </li>
 
-							<a href="#" class="image featured"><img src="images/pic08.jpg" alt="" /></a>
+          <li>
+            <a href="/projects/">
+              Projects
+            </a>
+          </li>
 
-							<p>Tincidunt eu elit diam magnis pretium accumsan etiam id urna. Ridiculus
-							ultricies curae quis et rhoncus velit. Lobortis elementum aliquet nec vitae
-							laoreet eget cubilia quam non etiam odio tincidunt montes. Elementum sem
-							parturient nulla quam placerat viverra mauris non cum elit tempus ullamcorper
-							dolor. Libero rutrum ut lacinia donec curae mus vel quisque sociis nec
-							ornare iaculis.</p>
+          <li>
+            <a href="/uagist/">
+              University of Arizona M.S. GIST
+            </a>
+          </li>
 
-						</div>
-					</section>
+          <li>
+            <a href="/contact/">
+              Contact &amp; Resume
+            </a>
+          </li>
 
-				<!-- Contact -->
-					<section id="contact" class="four">
-						<div class="container">
+        </ul>
 
-							<header>
-								<h2>Contact</h2>
-							</header>
+      </nav>
 
-							<p>Elementum sem parturient nulla quam placerat viverra
-							mauris non cum elit tempus ullamcorper dolor. Libero rutrum ut lacinia
-							donec curae mus. Eleifend id porttitor ac ultricies lobortis sem nunc
-							orci ridiculus faucibus a consectetur. Porttitor curae mauris urna mi dolor.</p>
+    </div>
 
-							<form method="post" action="#">
-								<div class="row">
-									<div class="col-6 col-12-mobile"><input type="text" name="name" placeholder="Name" /></div>
-									<div class="col-6 col-12-mobile"><input type="text" name="email" placeholder="Email" /></div>
-									<div class="col-12">
-										<textarea name="message" placeholder="Message"></textarea>
-									</div>
-									<div class="col-12">
-										<input type="submit" value="Send Message" />
-									</div>
-								</div>
-							</form>
+  </div>
 
-						</div>
-					</section>
 
-			</div>
+  <!-- ======================================================
+       MAIN CONTENT
+       ====================================================== -->
 
-		<!-- Footer -->
-			<div id="footer">
+  <div id="main">
 
-				<!-- Copyright -->
-					<ul class="copyright">
-						<li>&copy; Untitled. All rights reserved.</li><li>Design: <a href="http://html5up.net">HTML5 UP</a></li>
-					</ul>
+    <!-- INTRODUCTION -->
+    <section id="top" class="one dark cover">
 
-			</div>
+      <div class="container">
 
-		<!-- Scripts -->
-			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/jquery.scrolly.min.js"></script>
-			<script src="assets/js/jquery.scrollex.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
+        <header>
 
-	</body>
+          <p class="course-eyebrow">
+            University of Arizona | Fall 2026
+          </p>
+
+          <h2 class="alt">
+            GIST 604B<br />
+            <strong>Open Source GIS</strong>
+          </h2>
+
+          <p>
+            A portfolio of geospatial projects using
+            open-source software, spatial databases,
+            Python, and interactive web mapping.
+          </p>
+
+        </header>
+
+        <footer>
+
+          <a
+            href="#portfolio"
+            class="button scrolly"
+          >
+            Explore Course Projects
+          </a>
+
+        </footer>
+
+      </div>
+
+    </section>
+
+
+    <!-- ====================================================
+         COURSE PROJECTS
+         ==================================================== -->
+
+    <section id="portfolio" class="two">
+
+      <div class="container">
+
+        <header>
+          <h2>Course Projects</h2>
+        </header>
+
+        <p class="section-intro">
+          These projects were completed as part of
+          GIST 604B: Open Source GIS at the
+          University of Arizona.
+
+          They cover desktop mapping, geospatial
+          programming, spatial database analysis,
+          OpenStreetMap workflows, and interactive
+          WebGIS development.
+        </p>
+
+        <div class="row">
+
+          <!-- ASSIGNMENT 2 -->
+          <div class="col-4 col-12-mobile">
+
+            <article class="item course-card">
+
+              <div class="course-graphic qgis-graphic">
+                <span
+                  class="icon solid fa-layer-group"
+                  aria-hidden="true"
+                ></span>
+              </div>
+
+              <div class="course-card-body">
+
+                <p class="course-module">
+                  Assignment 2
+                </p>
+
+                <h3>QGIS Desktop GIS</h3>
+
+                <p>
+                  Ten QGIS projects covering coordinate
+                  reference systems, attribute tables,
+                  raster and vector analysis,
+                  spatial joins, georeferencing,
+                  and map production.
+                </p>
+
+                <p class="course-tools">
+                  <strong>Tools:</strong>
+                  QGIS 3.40.6, Processing Toolbox,
+                  Georeferencer
+                </p>
+
+                <div class="course-links">
+
+                  <a
+                    class="course-link"
+                    href="https://github.com/parkerjleclair/gist-604b-assignment2"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    GitHub Repository
+                  </a>
+
+                </div>
+
+              </div>
+
+            </article>
+
+          </div>
+
+
+          <!-- ASSIGNMENT 3 -->
+          <div class="col-4 col-12-mobile">
+
+            <article class="item course-card">
+
+              <div class="course-graphic python-graphic">
+                <span
+                  class="icon brands fa-python"
+                  aria-hidden="true"
+                ></span>
+              </div>
+
+              <div class="course-card-body">
+
+                <p class="course-module">
+                  Assignment 3
+                </p>
+
+                <h3>Python for GIS</h3>
+
+                <p>
+                  Python exercises for tabular, vector,
+                  and raster data processing.
+
+                  Includes exploratory Jupyter notebooks,
+                  reusable Python scripts, and automated
+                  tests for selected functionality.
+                </p>
+
+                <p class="course-tools">
+                  <strong>Tools:</strong>
+                  Python, pandas, GeoPandas,
+                  Rasterio, Jupyter, pytest
+                </p>
+
+                <div class="course-links">
+
+                  <a
+                    class="course-link"
+                    href="https://github.com/parkerjleclair/gist604b-python-fa26"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    GitHub Repository
+                  </a>
+
+                </div>
+
+              </div>
+
+            </article>
+
+          </div>
+
+
+          <!-- ASSIGNMENT 4 -->
+          <div class="col-4 col-12-mobile">
+
+            <article class="item course-card">
+
+              <div class="course-graphic postgis-graphic">
+                <span
+                  class="icon solid fa-database"
+                  aria-hidden="true"
+                ></span>
+              </div>
+
+              <div class="course-card-body">
+
+                <p class="course-module">
+                  Assignment 4
+                </p>
+
+                <h3>PostGIS Spatial Databases</h3>
+
+                <p>
+                  Spatial SQL exercises covering
+                  database queries, geometry operations,
+                  spatial relationships, and spatial joins
+                  in a Docker-based PostgreSQL/PostGIS
+                  development environment.
+                </p>
+
+                <p class="course-tools">
+                  <strong>Tools:</strong>
+                  PostgreSQL, PostGIS, SQL,
+                  Docker, GitHub Codespaces
+                </p>
+
+                <div class="course-links">
+
+                  <a
+                    class="course-link"
+                    href="https://github.com/parkerjleclair/gist604b-postgis-fa26"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    GitHub Repository
+                  </a>
+
+                </div>
+
+              </div>
+
+            </article>
+
+          </div>
+
+
+          <!-- ASSIGNMENT 5 -->
+          <div class="col-6 col-12-mobile">
+
+            <article class="item course-card">
+
+              <div class="course-graphic osm-graphic">
+                <span
+                  class="icon solid fa-map-marked-alt"
+                  aria-hidden="true"
+                ></span>
+              </div>
+
+              <div class="course-card-body">
+
+                <p class="course-module">
+                  Assignment 5
+                </p>
+
+                <h3>OpenStreetMap &amp; PostGIS</h3>
+
+                <p>
+                  Spatial analysis using OpenStreetMap
+                  data, PostgreSQL/PostGIS, and Python.
+
+                  Coursework included Arizona spatial
+                  SQL exercises and an independent study
+                  of mapped roads and rivers in
+                  Adirondack Park, New York.
+                </p>
+
+                <p>
+                  The Adirondack analysis identified
+                  approximately 13.73% of mapped river
+                  and stream length within 100 meters
+                  of selected roads.
+                </p>
+
+                <p class="course-tools">
+                  <strong>Tools:</strong>
+                  OpenStreetMap, PostgreSQL,
+                  PostGIS, Python, GeoPandas
+                </p>
+
+                <div class="course-links">
+
+                  <a
+                    class="course-link"
+                    href="https://github.com/parkerjleclair/gist604b-osm-postgis-fa26"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    GitHub Repository
+                  </a>
+
+                </div>
+
+              </div>
+
+            </article>
+
+          </div>
+
+
+          <!-- ASSIGNMENT 6 -->
+          <div class="col-6 col-12-mobile">
+
+            <article class="item course-card featured-project">
+
+              <div class="course-graphic leaflet-graphic">
+                <span
+                  class="icon solid fa-globe-americas"
+                  aria-hidden="true"
+                ></span>
+              </div>
+
+              <div class="course-card-body">
+
+                <p class="course-module">
+                  Assignment 6 • Interactive WebGIS
+                </p>
+
+                <h3>
+                  Adirondack Road–Freshwater
+                  Proximity Inventory
+                </h3>
+
+                <p>
+                  An interactive Leaflet map showing
+                  freshwater features near roads
+                  within Adirondack Park.
+
+                  The application includes seven
+                  GeoJSON datasets, independent
+                  layer controls, interactive popups,
+                  proximity statistics, and a
+                  responsive map legend.
+                </p>
+
+                <p>
+                  Spatial analysis identified
+                  1,344 mapped geometric intersections
+                  between road and waterway centerlines.
+
+                  These locations are not verified
+                  bridges, culverts, or runoff
+                  entry points.
+                </p>
+
+                <p class="course-tools">
+                  <strong>Tools:</strong>
+                  Leaflet, JavaScript, HTML,
+                  CSS, GeoJSON, PostGIS
+                </p>
+
+                <div class="course-links">
+
+                  <a
+                    class="course-link"
+                    href="https://parkerjleclair.github.io/gist604b-webgis-leaflet-fa26/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    View Interactive Map
+                  </a>
+
+                  <a
+                    class="course-link"
+                    href="https://github.com/parkerjleclair/gist604b-webgis-leaflet-fa26"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    GitHub Repository
+                  </a>
+
+                </div>
+
+              </div>
+
+            </article>
+
+          </div>
+
+        </div>
+
+
+        <p class="course-note">
+          The Adirondack analyses are preliminary
+          geographic inventories.
+
+          Proximity to roads does not establish
+          road-salt application, chloride exposure,
+          or freshwater contamination.
+        </p>
+
+      </div>
+
+    </section>
+
+
+    <!-- ====================================================
+         TECHNICAL SKILLS
+         ==================================================== -->
+
+    <section id="skills" class="three">
+
+      <div class="container">
+
+        <header>
+          <h2>Technical Skills</h2>
+        </header>
+
+        <p class="section-intro">
+          Open-source geospatial tools and workflows
+          used throughout the course and in related
+          GIS projects.
+        </p>
+
+        <div class="row">
+
+          <div class="col-6 col-12-mobile">
+
+            <div class="skill-card">
+
+              <h3>Desktop GIS &amp; Cartography</h3>
+
+              <p>
+                QGIS, ArcGIS Pro, coordinate systems,
+                raster and vector analysis,
+                georeferencing, and map layouts.
+              </p>
+
+            </div>
+
+          </div>
+
+
+          <div class="col-6 col-12-mobile">
+
+            <div class="skill-card">
+
+              <h3>Geospatial Programming</h3>
+
+              <p>
+                Python, pandas, GeoPandas, Rasterio,
+                Jupyter notebooks, and automated testing.
+              </p>
+
+            </div>
+
+          </div>
+
+
+          <div class="col-6 col-12-mobile">
+
+            <div class="skill-card">
+
+              <h3>Spatial Databases</h3>
+
+              <p>
+                PostgreSQL, PostGIS, SQL,
+                spatial joins, proximity analysis,
+                buffering, and geometry processing.
+              </p>
+
+            </div>
+
+          </div>
+
+
+          <div class="col-6 col-12-mobile">
+
+            <div class="skill-card">
+
+              <h3>Web GIS &amp; Development</h3>
+
+              <p>
+                Leaflet, JavaScript, HTML,
+                CSS, GeoJSON, Git, GitHub,
+                GitHub Pages, and Docker.
+              </p>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ====================================================
+         ABOUT
+         ==================================================== -->
+
+    <section id="about" class="three">
+
+      <div class="container">
+
+        <header>
+          <h2>About Me</h2>
+        </header>
+
+        <div class="course-about">
+
+          <p>
+            I'm Parker, a geologist with a bachelor's
+            degree in Geology from SUNY Plattsburgh.
+
+            I'm currently pursuing a master's degree
+            in Geographic Information Systems
+            Technology at the University of Arizona.
+          </p>
+
+          <p>
+            I grew up in the Adirondack Mountains
+            of northern New York, and that region
+            continues to influence the projects
+            I'm interested in.
+
+            I particularly enjoy using GIS and
+            remote sensing to investigate
+            environmental processes, landscape
+            change, and spatial patterns.
+          </p>
+
+          <p>
+            My work combines geological field
+            experience with spatial analysis,
+            data processing, and geospatial
+            visualization.
+
+            I value open-source tools because
+            they support reproducible and
+            accessible technical workflows.
+          </p>
+
+          <p>
+            This portfolio highlights the
+            technologies and methods explored
+            during GIST 604B in Fall 2026.
+          </p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ====================================================
+         CONTACT
+         ==================================================== -->
+
+    <section id="contact" class="four">
+
+      <div class="container">
+
+        <header>
+          <h2>Contact &amp; Professional Links</h2>
+        </header>
+
+        <p>
+          For additional GIS, geology, and remote
+          sensing projects, visit my main
+          professional website.
+        </p>
+
+        <div class="course-contact-links">
+
+          <a href="/">
+            Main Website
+          </a>
+
+          <a href="/projects/">
+            GIS &amp; Geology Projects
+          </a>
+
+          <a
+            href="https://github.com/parkerjleclair"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            GitHub
+          </a>
+
+          <a href="/contact/">
+            Contact &amp; Resume
+          </a>
+
+        </div>
+
+        <p class="course-back-link">
+          <a href="/uagist/">
+            Back to University of Arizona
+            GIST Coursework
+          </a>
+        </p>
+
+      </div>
+
+    </section>
+
+  </div>
+
+
+  <!-- ======================================================
+       FOOTER
+       Retain HTML5 UP attribution
+       ====================================================== -->
+
+  <div id="footer">
+
+    <ul class="copyright">
+
+      <li>
+        &copy; 2026 Parker J. LeClair
+      </li>
+
+      <li>
+        Design:
+        <a href="https://html5up.net">
+          HTML5 UP
+        </a>
+      </li>
+
+      <li>
+        GIST 604B | University of Arizona
+      </li>
+
+    </ul>
+
+  </div>
+
+
+  <!-- Original HTML5 UP Prologue scripts -->
+
+  <script src="assets/js/jquery.min.js"></script>
+  <script src="assets/js/jquery.scrolly.min.js"></script>
+  <script src="assets/js/jquery.scrollex.min.js"></script>
+  <script src="assets/js/browser.min.js"></script>
+  <script src="assets/js/breakpoints.min.js"></script>
+  <script src="assets/js/util.js"></script>
+  <script src="assets/js/main.js"></script>
+
+</body>
 </html>
