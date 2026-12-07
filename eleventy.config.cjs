@@ -1,4 +1,5 @@
 module.exports = function(eleventyConfig) {
+  eleventyConfig.addPassthroughCopy("CNAME");
   eleventyConfig.addPassthroughCopy({"assets":"assets"});
   // Keep original GIST 604B pages and supporting files available until migrated.
   if (require('node:fs').existsSync('uagist/gist604b')) {
