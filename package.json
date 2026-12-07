@@ -1,0 +1,26 @@
+{
+  "name": "parkerjleclair.com",
+  "version": "1.0.0",
+  "description": "Personal geology and GIS portfolio website",
+  "main": "index.js",
+  "scripts": {
+    "build": "node scripts/fix-frontmatter.cjs && eleventy",
+    "start": "node scripts/fix-frontmatter.cjs && eleventy --serve --port=8083"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/parkerjleclair/parkerjleclair.com.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/parkerjleclair/parkerjleclair.com/issues"
+  },
+  "homepage": "https://github.com/parkerjleclair/parkerjleclair.com#readme",
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.8",
+    "sharp": "^0.35.6"
+  }
+}

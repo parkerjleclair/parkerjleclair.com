@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<!-- Prologue design attribution: HTML5 UP (html5up.net), CC BY 3.0 -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#3977ad">
+  <title>{{ title | default('Parker J. LeClair') | escape }}</title>
+  <meta name="description" content="{{ description | default('Portfolio of Parker J. LeClair: geology, GIS, remote sensing, and cartography.') | escape }}">
+  <link rel="icon" type="image/png" href="/assets/PJL_Favicon2.png">
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <script src="/assets/js/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <button class="mobile-menu-toggle" type="button" aria-label="Open navigation menu" aria-controls="header" aria-expanded="false">
+    <span aria-hidden="true">☰</span><span>Menu</span>
+  </button>
+  <button class="menu-backdrop" type="button" aria-label="Close navigation menu" hidden></button>
+  {% include "components/sidebar.njk" %}
+  <div id="main">
+    <main class="site-content" id="main-content" tabindex="-1">
+      {{ content | safe }}
+    </main>
+  </div>
+  <footer id="footer">
+    <p>© 2026 Parker J. LeClair · Design adapted from <a href="https://html5up.net">HTML5 UP</a></p>
+  </footer>
+</body>
+</html>

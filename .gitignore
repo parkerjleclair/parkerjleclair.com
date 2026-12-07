@@ -1,0 +1,11 @@
+﻿# Installed Node.js dependencies
+node_modules/
+
+# Generated Eleventy website
+_site/
+
+# Local development files
+.DS_Store
+Thumbs.db
+.website-backups/
+website-audit.zip
